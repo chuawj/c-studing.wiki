@@ -1,0 +1,19 @@
+Welcome to the c-studing wiki!
+
+---------------------------
+[구글~](https://www.google.com/s)
+***
+## 1.연습제목 1
+ -c#
+ -c++
+## 2.연습제목 2
+ * 태그1
+ * 태그2
+
+```c++
+#include <stdio.h>
+int main()
+{
+   return(0)
+}
+```
