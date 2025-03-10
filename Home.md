@@ -2,6 +2,7 @@ Welcome to the c-studing wiki!
 
 ---------------------------
 [구글~](https://www.google.com/s)
+* [[c언어 주요 문법 정리(gpt version)]]
 ***
 ## 1.연습제목 1
  -c#
